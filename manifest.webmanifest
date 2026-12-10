@@ -1,0 +1,12 @@
+{
+  "name": "Sala per due",
+  "short_name": "Sala per due",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0a09",
+  "theme_color": "#0c0a09",
+  "icons": [
+    { "src": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f37f/512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
